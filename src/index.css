@@ -1,0 +1,67 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #19231e;
+  background: #f6f7f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f6f7f2;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+::selection {
+  background: #c8f169;
+  color: #19231e;
+}
+
+@layer components {
+  .sb-container {
+    @apply mx-auto w-full max-w-7xl px-5 md:px-10;
+  }
+
+  .sb-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full
+    bg-forest px-6 py-3 text-sm font-semibold text-white
+    transition duration-200 hover:bg-[#193b2b];
+  }
+
+  .sb-button-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full
+    border border-[#e5e9e2] bg-white px-6 py-3
+    text-sm font-semibold text-ink transition hover:bg-[#f0f2ed];
+  }
+
+  .sb-card {
+    @apply rounded-2xl border border-[#e5e9e2] bg-white;
+  }
+}
